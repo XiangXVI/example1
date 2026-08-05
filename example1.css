@@ -1,0 +1,58 @@
+.Color1{
+    background-color: #E6F7F5;
+}
+
+.One{
+    display: flex; padding: 10px 5%;
+}
+.OneText1{
+    width: 95%; height: 50px;
+}
+.OneText2{
+    border: 2px; border-radius: 12px; font-weight: bold; background-color: #CBE3F7; height: 20px; width: 5%; text-align: center;
+}
+
+.Two{
+    display: flex; gap: 20px; padding: 10px 5%; align-items: center;
+}
+.TwoBlock1{
+    display: flex; padding: 10px;border: 2px; border-radius: 12px; font-weight: bold; background-color: white; align-items: center; width: 10%;
+}
+.TwoCycle1{
+    border: 2px; border-radius: 50%; background-color: #CBE3F7; width: 30px; height: 30px;
+}
+.TwoText1{
+    padding: 10px;
+}
+.TwoText2{
+    padding: 20px; border: 2px; border-radius: 12px; font-weight: bold; background-color: #CBE3F7; width: 10%;
+}
+.TwoText3{
+    padding: 20px; border: 2px; border-radius: 12px; font-weight: bold; background-color: white; width: 40%; text-align: right;
+}
+.TwoText4{
+    padding: 20px; border: 2px; border-radius: 12px; font-weight: bold; background-color: red; color: white; width: 10%;
+}
+
+.Three{
+    padding: 10px 5%; font-size: larger;
+}
+.ThreeBlock1{
+    display: flex; padding: 20px; border: 2px; border-radius: 12px; font-weight: bold; background-color: white;gap: 100px; width: 97%; align-items: center;
+}
+.ThreeBlock2{
+    display: flex; align-items: center; gap: 5px;
+}
+
+.Four{
+    display: flex; gap: 20px; padding: 10px 5%;
+}
+.FourBlock1{
+    padding: 20px; border: 2px; border-radius: 12px; font-weight: bold; background-color: white; width: 40%; font-size: large;
+}
+.FourText1{
+    padding: 5px; border: 1px solid black; border-radius: 12px; width: 80px;
+}
+.FourBlock2{
+    padding: 20px; border: 2px; border-radius: 12px; font-weight: bold; background-color: white; width: 60%; padding: 50px; font-size: large;
+}
