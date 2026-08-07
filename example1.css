@@ -56,3 +56,19 @@
 .FourBlock2{
     padding: 20px; border: 2px; border-radius: 12px; font-weight: bold; background-color: white; width: 60%; padding: 50px; font-size: large;
 }
+.FourText2{
+    font-size: 30px;
+}
+.FourText3{
+    border: 1px solid blue; width: 300px; height: 20px; padding: 10px;
+}
+
+.Five{
+    display: flex; font-weight: bold; padding: 30px; gap: 40px;
+}
+.FiveText1{
+    width: 87%; text-align: right; padding: 10px; font-size: 20px;
+}
+.FiveText2{
+    border: 2px; border-radius: 12px; background-color: red; color: white; width: 120px; text-align: center; padding: 10px;
+}
